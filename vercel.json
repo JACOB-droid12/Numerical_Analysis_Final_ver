@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "cd new-migration/roots-react-workbench && npm ci",
+  "buildCommand": "cd new-migration/roots-react-workbench && npm run build",
+  "outputDirectory": "new-migration/roots-react-workbench/dist"
+}
